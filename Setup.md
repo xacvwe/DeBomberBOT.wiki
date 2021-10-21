@@ -15,5 +15,5 @@ Now we can paste it in to the code and we're ready to run the bot with your acco
 
 Note:
 
-    You can use incognito to setup a bot account, you will need to set a photo, name, or if you want anyone to know who owns the bot,
-    You can link your discord to the bot.
+    You can use incognito to setup a bot account, you will need to set a photo, name,
+    or if you want anyone to know who owns the bot, you can link your discord to the bot.
