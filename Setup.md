@@ -11,7 +11,7 @@ Now we need to copy ``jklmSettings`` and ``jklmUserToken`` from Local Storage
 
 Now we can paste it in to the code and we're ready to run the bot with your account.
 
-![](https://cdn.discordapp.com/attachments/887500045304344607/900569161305055313/unknown.png)
+![](https://cdn.discordapp.com/attachments/887500045304344607/900570743656558683/unknown.png)
 
 Note:
 
